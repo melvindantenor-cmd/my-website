@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MILESTONES IN COMPUTER HISTORY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>MILESTONES IN COMPUTER HISTORY</h1>
+  </header>
+
+  <main id="milestones"></main>
+
+  <footer>
+    <p>&copy; 2025 MILESTONES IN COMPUTER HISTORY</p>
+  </footer>
+
+  <script>
+    const milestones = [
+      {
+        name: "Analytical Engine (1837)",
+        description:
+          "It was designed by Charles Babbage wherein it was the first mechanical general-purpose computer concept. It introduced the idea of programmable computation using punched cards, replacing basic calculating tools like the abacus and mechanical calculators.",
+        impact:
+          "Although it is never fully built, its design introduced the foundations of input, processing, memory, and output. This milestone showed that machines could follow instructions which inspired later generations. By establishing the programmable model, it paved the way for faster, automated computation rather than manual calculations."
+      },
+      {
+        name: "Electronic Numerical Integrator and Computer (ENIAC) (1945)",
+        description:
+          "ENIAC was the first general-purpose electronic digital computer, using vacuum tubes for computation. It replaced electromechanical devices that relied on relays and mechanical switches.",
+        impact:
+          "ENIAC could perform calculations thousands of times faster than human clerks or mechanical machines. It executed about 5,000 additions per second, revolutionizing military calculations and scientific research. This jump from mechanical to electronic processing was the foundation of modern computing speed."
+      },
+      {
+        name: "Transistors (1947)",
+        description:
+          "It was invented at Bell Labs wherein it replaced bulky and power-hungry vacuum tubes. They were smaller, more reliable, and consumed less energy.",
+        impact:
+          "Transistors enabled computers to become smaller, faster, and more efficient. Unlike vacuum tubes, they didn’t burn out frequently, which reduced downtime and maintenance. This change allowed computers to transition from room-sized machines to smaller, more practical devices, increasing processing speed while decreasing size and cost."
+      },
+      {
+        name: "Integrated Circuit (1958)",
+        description:
+          "It was created by Jack Kilby and Robert Noyce, integrated circuits combined multiple transistors and components into a single chip. This replaced the need for wiring many individual transistors together.",
+        impact:
+          "Integrated circuits improved reliability and reduced the size of computers. They allowed more components to fit in a smaller area, which increased processing speeds and reduced power consumption. This made computers affordable for businesses and, eventually, individuals, accelerating the spread of computing technology."
+      },
+      {
+        name: "Intel 4004 Microprocessor (1971)",
+        description:
+          "The microprocessor was the first complete CPU on a single chip, developed by Intel. It replaced systems that required multiple separate chips for arithmetic, logic, and control.",
+        impact:
+          "Microprocessors made personal computers possible. They increased processing speed while lowering cost and size, starting the PC revolution in homes, schools, and offices."
+      },
+      {
+        name: "Graphical User Interface (GUI) (1980s)",
+        description:
+          "It was introduced by Xerox PARC and popularized by Apple and Microsoft wherein GUIs allowed users to interact with computers using icons, windows, and a mouse instead of text-based commands. This replaced command-line interfaces as the primary user input system.",
+        impact:
+          "GUIs improved usability, making computers accessible to non-technical people. While they required more computing power to render graphics, advancements in processors and memory balanced this demand. The result was wider computer adoption, sparking productivity software, creative tools, and a consumer-focused computer market."
+      },
+      {
+        name: "World Wide Web (1991)",
+        description:
+          "It was created by Tim Berners-Lee wherein the web connected computers globally through hypertext and browser. It replaced isolated computing and limited networks like ARPANET and enabled universal information sharing.",
+        impact:
+          "The web turned computers into tools for communication and information sharing. It pushed the need for faster processors, larger storage, and stronger networks. This shift connected businesses, schools, and people everywhere."
+      },
+      {
+        name: "Cloud Computing (2006)",
+        description:
+          "It was popularized by Amazon Web Services wherein cloud computing shifted processing and storage from local machines to remote servers, accessible via the internet. It replaced dependence on powerful local hardware for many tasks.",
+        impact:
+          "Cloud computing revolutionized scalability and accessibility. Instead of requiring expensive, high-performance personal machines, users could access vast computing power on demand. This allowed startups, researchers, and businesses to process massive datasets, run applications globally, and store information securely without local limitations."
+      },
+      {
+        name: "Artificial Intelligence & Machine Learning (2010s)",
+        description:
+          "AI and machine learning algorithms enabled computers to learn patterns from data, moving beyond explicit programming. This replaced traditional rule-based computing for many tasks like image recognition and natural language processing.",
+        impact:
+          "AI accelerated computing into predictive and autonomous systems. Advances in GPUs and specialized chips allowed machines to train on massive datasets at unprecedented speeds. The result is smarter applications like self-driving cars, speech recognition, and medical diagnostics that rely on high-performance computing to function in real time."
+      }
+    ];
+
+    const container = document.getElementById("milestones");
+
+    milestones.forEach(m => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <h2>${m.name}</h2>
+        <p><strong>Description:</strong> ${m.description}</p>
+        <p><strong>Performance Impact:</strong> ${m.impact}</p>
+      `;
+      container.appendChild(card);
+    });
+  </script>
+</body>
+</html>
+
+
